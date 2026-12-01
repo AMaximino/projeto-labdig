@@ -36,9 +36,12 @@ back/node_modules/
 .vscode/
 
 # Modelagem (ambiente Python local)
-modelagem/.venv/
+caixa/modelo-3d/.venv/
 __pycache__/
 
 # Vídeos (grandes demais para o GitHub)
-video-demostracao/*.MOV
-video-demostracao/*.mp4
+apresentacao/video/*.MOV
+apresentacao/video/*.mp4
+
+# Arquivos temporários do Office (arquivo aberto no Word/PowerPoint)
+~$*
