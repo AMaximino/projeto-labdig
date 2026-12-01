@@ -45,3 +45,6 @@ apresentacao/video/*.mp4
 
 # Arquivos temporários do Office (arquivo aberto no Word/PowerPoint)
 ~$*
+
+# Pacote de código da entrega (gerado por entrega/gerar_pacote.sh)
+entrega/*.zip
