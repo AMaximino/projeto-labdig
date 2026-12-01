@@ -1,6 +1,6 @@
 """Diagrama de ligações da caixa (docs/images/ligacoes-caixa.png).
 
-    modelagem/.venv/bin/python docs/images/ligacoes-caixa.py
+    caixa/modelo-3d/.venv/bin/python docs/images/ligacoes-caixa.py
 """
 from pathlib import Path
 

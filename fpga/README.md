@@ -4,6 +4,9 @@
 - `testbench/`: testbenches Verilog.
 - `quartus/`: projeto e atribuições de pinos para Terasic DE0-CV
   (`5CEBA4F23C7`).
+- `quartus/historico/`: arquivos `.qar` de cada entrega (semanas 1 a 5 e
+  final), mantidos só como histórico. O projeto atual é
+  `quartus/projeto_labdig.qpf`.
 - `sim/`: arquivos de simulação ModelSim/QuestaSim.
 - `configuracao/`: pinagens da placa (PDF/CSV com os botões do jogo) e
   configuração de forma de onda.

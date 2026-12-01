@@ -3,7 +3,7 @@
 Uso (a partir da raiz do repositório):
     python3 docs/images/semana4/gerar_imagens_semana4.py \
         --vcd semana4.vcd --transcript transcript_run.txt \
-        --qarlog fpga/quartus/projeto_labdig_semana_4.qarlog \
+        --qarlog fpga/quartus/historico/projeto_labdig_semana_4.qarlog \
         --map-summary <pasta restaurada>/quartus/output_files/circuito_jogo_financeiro.map.summary
 
 - semana4.vcd: gerado por `vvp s4 +vcd` (circuito_caixa_semana4_tb)

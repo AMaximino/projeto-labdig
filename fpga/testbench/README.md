@@ -52,4 +52,4 @@ O cenário 10 imprime um `AVISO`: o evento 12 (fim de jogo) da telemetria sai
 quando começa a última jogada, antes de a UC chegar a `FIM_JOGO`; o LED
 `terminou` está correto. Os arquivos estão empacotados em
 `fpga/archive/simulacoes-semana4.zip`, e o projeto Quartus da semana em
-`fpga/quartus/projeto_labdig_semana_4.qar`.
+`fpga/quartus/historico/projeto_labdig_semana_4.qar`.
