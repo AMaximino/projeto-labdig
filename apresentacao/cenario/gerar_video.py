@@ -44,6 +44,7 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:
     quadros = [0, total // 6, total // 3, total // 2, 2 * total // 3, 5 * total // 6] if args.previa else range(total)
     for i in quadros:
         pagina.evaluate(PARA_EM, i * 1000 / FPS)
+        pagina.wait_for_timeout(40)  # deixa o navegador desenhar o instante novo
         destino = (AQUI / f"previa_{i:04d}.png") if args.previa else Path(tmp) / f"q{i:04d}.png"
         pagina.screenshot(path=str(destino))
         if not args.previa and i % 120 == 0:
@@ -51,6 +52,7 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:
     # confere a emenda: o instante 24 s tem que ser igual ao 0 s
     if not args.previa:
         pagina.evaluate(PARA_EM, LOOP_S * 1000)
+        pagina.wait_for_timeout(100)
         pagina.screenshot(path=str(Path(tmp) / "emenda.png"))
     nav.close()
 

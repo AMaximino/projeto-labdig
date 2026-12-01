@@ -1,14 +1,19 @@
 # Cenário em loop
 
-Cenário animado para ficar numa tela ao lado do jogo durante a Feira:
-uma cidadezinha em tons pastel com moedas, notas, livros, peças de montar,
-videogame e computador subindo devagar, um cofrinho recebendo moedas, uma
-árvore de moedas crescendo e carros passando. No topo, frases curtas trocam a
-cada 6 s: "Trabalhe e ganhe dinheiro", "Estude e aprenda mais", "Guarde e veja
-crescer" e "Vamos jogar?".
+Cenário animado para ficar numa tela ao lado do jogo durante a Feira e no
+fundo da capa do pitch: uma cidadezinha colorida (céu azul, verde, laranja,
+rosa e amarelo) em que tudo tem carinha. Um trenzinho atravessa
+a cidade levando os itens da loja do jogo (carro, casa, livros, peça de montar,
+videogame e computador); moedinhas pulam da pilha para dentro do cofrinho, que
+balança e mostra "+ R$"; a árvore do investimento amadurece moedas que caem no
+cestinho; a placa "Seu progresso" enche as barras de dinheiro, estudo e
+investimento, com as 3 vidas ao lado; balões de moeda e de coração sobem atrás
+da cidade. No topo, frases curtas trocam a cada 4 s: "Trabalhe e ganhe
+dinheiro", "Estude e ganhe mais", "Guarde e veja render", "Escolha o que
+comprar", "Errar faz parte" e "Vamos jogar?".
 
-Pensado para conforto sensorial: cores suaves, movimentos lentos e nada que
-pisque. O ciclo inteiro dura 24 s e emenda sem corte.
+Pensado para conforto sensorial: cores suaves, movimentos contínuos e nada que
+pisque ou mude a luz de repente. O ciclo inteiro dura 24 s e emenda sem corte.
 
 ## Como abrir
 
