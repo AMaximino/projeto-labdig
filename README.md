@@ -7,7 +7,8 @@ rodam numa FPGA, e um painel web mostra na hora o que aconteceu com o dinheiro.
 A compra com RFID é só uma simulação educativa: o cartão escolhe um item e
 nada é cobrado.
 
-PCS3635 — Laboratório Digital I · Turma 6 · Bancada BA6 ·
+PCS3635 — Laboratório de Projeto de Sistemas Digitais I · Turma 6 ·
+Bancada BA6 · Prof. Reginaldo Arakaki ·
 Gabriel Prodossimo, Luís Pinton e Sophia Mariano.
 
 ![Painel do jogador](docs/images/semana5/painel-jogador-tela-unica.png)
@@ -24,6 +25,7 @@ Gabriel Prodossimo, Luís Pinton e Sophia Mariano.
 | Cortar a caixa, imprimir os adesivos, ver o modelo 3D | [`caixa/`](caixa/README.md) |
 | Pitch, roteiro da demonstração, manual do jogador, vídeo | [`apresentacao/`](apresentacao/README.md) |
 | Guias técnicos, relatórios semanais, diagramas e fotos | [`docs/`](docs/README.md) |
+| Ver a documentação final e o que vai na entrega | [`entrega/`](entrega/README.md) |
 | Saber o que a especialista pediu e o que mudou | [`docs/FEEDBACK_ESPECIALISTA.md`](docs/FEEDBACK_ESPECIALISTA.md) |
 
 ## Estrutura
@@ -44,6 +46,7 @@ apresentacao/   material da feira
   cenario/        script que gera o vídeo do cenário animado
   video/          vídeo de demonstração (o .mp4 fica fora do Git, só as legendas)
   logo/           logotipo para impressão (RGB, CMYK e fundo transparente)
+entrega/        documentação final (.docx e .pdf) e script do pacote de código
 docs/           documentação geral
   guias/          como jogar, ligações da caixa, contrato UART/MQTT
   relatorios/     relatos e planejamentos semanais da disciplina
