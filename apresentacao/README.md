@@ -15,12 +15,9 @@ Material para apresentar o projeto e para quem vai jogar.
 
 | Arquivo | O que é |
 |---|---|
-| `pitch/Pitch_Feira_Animado.pptx` | deck colorido com GIFs animados, comercial e educativo, com as falas nas anotações. Pode ser importado no Google Slides. |
+| `pitch/Pitch_Feira.pptx` | deck da feira, comercial e educativo, colorido, com o cenário animado na capa e no fechamento, imagens do modelo 3D e do painel e as falas nas anotações. Pode ser importado no Google Slides. |
 | `pitch/Pitch_Aventura_Financeira_Evolution.pptx` / `.pdf` | versão anterior do pitch |
 | `pitch/Pitch feira T6BA6.pptx` | slides da feira feitos pela equipe |
-
-Os emojis animados do deck são do Noto Emoji Animation (Google), licença
-CC BY 4.0.
 
 ## Cenário animado
 
