@@ -1,4 +1,4 @@
-"""Gera as imagens 3D da caixa para o relatório (docs/images/caixa-3d-*.png).
+"""Gera as imagens 3D da caixa para o relatório (docs/images/modelo-3d/caixa-3d-*.png).
 
 Abre o visualizador web num Chrome/Chromium sem janela e salva capturas.
 Rode depois de caixa.py, na raiz do repositório:
@@ -19,7 +19,7 @@ import threading
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
-DOCS = AQUI.parents[1] / "docs" / "images"
+DOCS = AQUI.parents[1] / "docs" / "images" / "modelo-3d"
 sys.path.insert(0, str(AQUI / "arte"))
 from gerar_icones import achar_chrome  # noqa: E402
 

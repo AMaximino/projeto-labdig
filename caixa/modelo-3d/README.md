@@ -273,15 +273,15 @@ A página carrega o three.js da internet (jsDelivr).
 
 ### Imagens do relatório
 
-`docs/images/caixa-3d-fechada.png`, `caixa-3d-aberta.png` e `caixa-3d-cima.png`
+`docs/images/modelo-3d/caixa-3d-fechada.png`, `caixa-3d-aberta.png` e `caixa-3d-cima.png`
 saem do visualizador, capturadas por um Chrome sem janela:
 
 ```sh
 caixa/modelo-3d/.venv/bin/python caixa/modelo-3d/capturar.py
 ```
 
-O diagrama `docs/images/ligacoes-caixa.png` sai de
-`docs/images/ligacoes-caixa.py`.
+O diagrama `docs/images/diagramas/ligacoes-caixa.png` sai de
+`docs/images/diagramas/ligacoes-caixa.py`.
 
 ### No Fusion 360
 
