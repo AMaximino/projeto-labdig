@@ -11,7 +11,7 @@ PCS3635 — Laboratório de Projeto de Sistemas Digitais I · Turma 6 ·
 Bancada BA6 · Prof. Reginaldo Arakaki ·
 Gabriel Prodossimo, Luís Pinton e Sophia Mariano.
 
-![Painel do jogador](docs/images/semana5/painel-jogador-tela-unica.png)
+![Caixa final e painel na Feira de Projetos](docs/fotos/feira/feira-caixa-painel-cenario.jpeg)
 
 ## Onde está cada coisa
 
@@ -51,8 +51,8 @@ docs/           documentação geral
   guias/          como jogar, ligações da caixa, contrato UART/MQTT
   relatorios/     relatos e planejamentos semanais da disciplina
   referencias/    especificação da disciplina
-  images/         diagramas e imagens dos relatórios
-  fotos/          fotos da montagem e da equipe
+  images/         diagramas, modelo 3D e imagens dos relatórios (por semana e final)
+  fotos/          fotos da montagem e da Feira de Projetos
 ```
 
 ## Como funciona

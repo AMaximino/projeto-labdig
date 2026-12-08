@@ -2,7 +2,7 @@
 
 Tudo o que é preciso para fazer a caixa do jogo: furos, adesivos e modelo 3D.
 
-![Caixa pronta na bancada](../docs/fotos/montagem-2.jpeg)
+![Caixa pronta na bancada](../docs/fotos/feira/caixa-final-frente.jpeg)
 
 | Pasta | O que tem | Quando usar |
 |---|---|---|

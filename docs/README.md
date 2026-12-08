@@ -26,7 +26,10 @@ da avaliação da especialista e o que mudou no jogo por causa dela.
 | 1 | `Semana1_T6BA6_Relato.pdf` |
 | 3 | `Semana3_T6BA6_Relato.docx` |
 | 4 | `Semana4_T6BA6_Planejamento.docx`, `Semana4_T6BA6_Relato.docx` |
-| 5 | `Semana5_T6BA6_Planejamento.docx` / `.pdf` |
+| 5 | `Semana5_T6BA6_Planejamento.docx` / `.pdf`, `Semana5_T6BA6_Relato.docx` |
+
+A documentação final, que junta as cinco semanas, está em
+[`entrega/`](../entrega/README.md).
 
 Os projetos Quartus (`.qar`) de cada entrega ficam em
 [`fpga/quartus/historico/`](../fpga/quartus/historico/), e as simulações
@@ -38,16 +41,23 @@ empacotadas em [`fpga/archive/`](../fpga/archive/).
 
 ## Imagens (`images/`) e fotos (`fotos/`)
 
-- `images/`: diagramas de arquitetura, fluxo de dados, unidade de controle,
-  ligações da caixa e imagens 3D. `images/semana4/` e `images/semana5/` têm as
-  imagens usadas nos relatórios dessas semanas.
-- `fotos/`: fotos da montagem da caixa, do corte a laser e da equipe na
-  bancada.
+```text
+images/
+  diagramas/   arquitetura, fluxo de dados, unidade de controle, ligações da caixa
+  modelo-3d/   vistas do modelo 3D da caixa (geradas por caixa/modelo-3d/capturar.py)
+  semana4/     simulações, .qar e arte dos adesivos usados no relato da Semana 4
+  semana5/     painel do jogador, vida perdida, análise do aluno e livro de regras
+  final/       imagens novas da documentação final: saídas dos testes, modo
+               demonstração, cenário da Feira e as 8 páginas do manual
+fotos/
+  montagem/    bancada, corte a laser e montagem da caixa
+  feira/       caixa final e bancada na Feira de Projetos
+```
 
 Alguns diagramas são gerados por script:
 
 ```sh
-caixa/modelo-3d/.venv/bin/python docs/images/ligacoes-caixa.py        # ligacoes-caixa.png
-caixa/modelo-3d/.venv/bin/python caixa/modelo-3d/capturar.py          # caixa-3d-*.png
-python3 docs/images/semana4/gerar_imagens_semana4.py --help           # imagens da semana 4
+caixa/modelo-3d/.venv/bin/python docs/images/diagramas/ligacoes-caixa.py   # ligacoes-caixa.png
+caixa/modelo-3d/.venv/bin/python caixa/modelo-3d/capturar.py               # modelo-3d/caixa-3d-*.png
+python3 docs/images/semana4/gerar_imagens_semana4.py --help                # imagens da semana 4
 ```
